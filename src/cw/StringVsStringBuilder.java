@@ -36,7 +36,7 @@ public class StringVsStringBuilder {
             return "Error";
         }
 
-        String checkStr = str.toLowerCase();
+        String checkStr = str.trim().toLowerCase();
         StringBuilder strBld = new StringBuilder(checkStr);
 
         for (int i = 0; i < strBld.length(); i++) {
